@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Alumnos</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="container py-4">
+
+<h1 class="mb-4">Gestión de Alumnos</h1>
+
+<!-- Campo de búsqueda y botón de crear -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <input type="text" id="searchInput" class="form-control w-50" placeholder="Buscar alumno por nombre...">
+
+    <a href="alumno-form.html" class="btn btn-success ms-3">
+        Crear Alumno
+    </a>
+</div>
+
+
+<!-- Tabla -->
+<table class="table table-striped table-hover">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Acciones</th>
+    </tr>
+    </thead>
+    <tbody id="tablaAlumnos">
+    <!-- Aquí JS agregará las filas -->
+    </tbody>
+</table>
+
+<!-- Contenedor de paginación -->
+<nav>
+    <ul id="pagination" class="pagination">
+        <!-- Botones se generarán dinámicamente -->
+    </ul>
+</nav>
+
+<!-- JS -->
+<script src="alumnos.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
